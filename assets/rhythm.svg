@@ -22,13 +22,13 @@
     <text x="28" y="38" fill="#43dfcf" font-size="11" font-weight="700"
           letter-spacing="2.2">WEEKLY RHYTHM</text>
     <text x="466" y="38" fill="#7d8c8a" font-size="10.5"
-          text-anchor="end">3,403 contributions · peak Tueday</text>
+          text-anchor="end">3,412 contributions · peak Tueday</text>
     <path d="M28 54 H466" stroke="#ffffff" stroke-opacity="0.10"/>
     <path d="M34 152.5 H466" stroke="#ffffff" stroke-opacity="0.12"/>
-    <rect x="34.0" y="81.4" width="36" height="70.6" rx="6"
+    <rect x="34.0" y="80.4" width="36" height="71.6" rx="6"
           fill="#ffffff" fill-opacity="0.16"/>
-    <text x="52.0" y="73.4" fill="#7d8c8a"
-          font-size="10" font-weight="700" text-anchor="middle">599</text>
+    <text x="52.0" y="72.4" fill="#7d8c8a"
+          font-size="10" font-weight="700" text-anchor="middle">608</text>
     <text x="52.0" y="170" fill="#7d8c8a"
           font-size="10" font-weight="400"
           text-anchor="middle">Mon</text>
